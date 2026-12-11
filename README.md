@@ -50,3 +50,9 @@ python main.py
 ```
 
 Keep real database credentials out of source control. The model's displayed (R^2) score is computed on its training subset and should not be interpreted as test accuracy.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
